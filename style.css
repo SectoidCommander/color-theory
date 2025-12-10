@@ -9,6 +9,14 @@
 
 /* 1. Global Styles
 ======================================== */
+:root {
+    --primary-blue: #758BFA;
+    --primary-green: #B1FA75;
+    --primary-red: #FA9675;
+    --font-color: #0f0f0f;
+    --input-background-color: #ffffff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -26,7 +34,7 @@ body {
   width: 100%;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  color: #9B9B9B;
+  color: var(--font-color);
 }
 .clearfix::after {
   content: " ";
@@ -140,7 +148,7 @@ img {
 
 /* Site Footer */
 .footer {
-  background-color: #333333;
+  background-color: var(--primary-blue);
   color: #FFFFFF;
   padding: 30px;
   text-align: center;
@@ -179,14 +187,22 @@ button:hover {
   background-color: transparent;
   float: left;
 }
+
+.button-contact {
+  border: 1px solid var(--font-color);
+  color: var(--font-color);
+  background-color: transparent;
+  float: left;
+}
+
 input, textarea {
   margin-bottom: 15px;
   padding: 20px;
   border: none;
   box-shadow: none;
   transition: border-color 0.5s ease;
-  background-color: #333333;
-  color: #FFFFFF;
+  background-color: var(--input-background-color);
+  color: var(--font-color);
   font-size: 16px;
 }
 input {
@@ -200,7 +216,7 @@ textarea {
 /* 6. Page Styles
 ======================================== */
 .photo-hero {
-  background-color: #888888;
+  background-color: var(--primary-blue);
   min-height: 700px;
 }
 .photo-hero-text {
@@ -211,7 +227,7 @@ textarea {
   margin: 1em 0 40px;;
 }
 .photo-hero h1 span {
-  color: #333333;
+  color: var(--primary-green);
 }
 .photo-hero p {
   color: #FFFFFF;
@@ -236,7 +252,7 @@ textarea {
   height: auto;
 }
 .photo-blockquote {
-  background-color: #999999;
+  background-color: var(--primary-red);
   margin-top: -80px;
   padding-bottom: 80px;
 }
@@ -245,7 +261,6 @@ blockquote p {
   font-size: 24px;
   line-height: 1.4;
   text-align: center;
-  color: #FFFFFF;
 }
 blockquote:before {
   content: '  ';
@@ -253,7 +268,6 @@ blockquote:before {
   font-family: 'Playfair Display', Georgia, serif;
   text-align: center;
   font-size: 150px;
-  color: #FFFFFF;
   line-height: 30px;
   padding-top: 40px;
 }
@@ -263,7 +277,6 @@ blockquote footer {
   font-weight: 700;
   text-transform: uppercase;
   text-align: center;
-  color: #F9F9F9;
 }
 
 .photo-about, .photo-contact {
@@ -271,23 +284,21 @@ blockquote footer {
   padding: 80px 0;
 }
 .photo-about h2 {
-  color: #888888;
   margin-bottom: 30px;
 }
 .photo-about p {
-  color: #888888;
   padding: 0 10%;
   text-align: left;
 }
 .photo-contact {
-  background-color: #555555;
+  background-color: var(--primary-green);
 }
 .photo-contact h2 {
-  color: #FFFFFF;
+  color: var(--font-color);
   margin-bottom: 30px;
 }
 .photo-contact p {
-  color: #FFFFFF;
+  color: var(--font-color);
   padding: 0 10%;
   text-align: left;
 }
